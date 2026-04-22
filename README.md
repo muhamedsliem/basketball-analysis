@@ -86,7 +86,7 @@ basketball-analysis/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/basketball-analysis.git
+git clone https://github.com/muhamedsliem/basketball-analysis.git
 cd basketball-analysis
 ```
 
