@@ -1,0 +1,18 @@
+[project]
+name = "basketball-analysis-project"
+version = "0.1.0"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "huggingface-hub==0.23.0",
+    "numpy==1.26.4",
+    "opencv-contrib-python==4.10.0.84",
+    "opencv-python==4.10.0.84",
+    "pandas==2.2.2",
+    "pillow==10.4.0",
+    "scipy==1.11.4",
+    "supervision==0.27.0.post1",
+    "torch==2.1.2",
+    "torchvision==0.16.2",
+    "transformers==4.41.2",
+    "ultralytics==8.4.21",
+]
