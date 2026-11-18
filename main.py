@@ -17,16 +17,16 @@ from speed_and_distance_calculator import SpeedAndDistanceCalculator
 
 def main():
     #read video
-    video_frames=read_video(video_path="input_videos/video_1.mp4")
+    video_frames=read_video(video_path="input_videos/video_3.mp4")
     ################################################################
     player_tracks=PlayerTracker(model_path="models/detector_model_1.pt")
     player=player_tracks.get_objects_tracks(frames=video_frames,
-                                            read_from_stub=True,
+                                            read_from_stub=False,
                                             stub_path="stubs/player_stubs.pkl")
     ##################################################################
     ball_tracker=BallTracks(model_path="models/detector_model_1.pt")
     ball=ball_tracker.get_objects_tracks(frames=video_frames,
-                                         read_from_stub=True,
+                                         read_from_stub=False,
                                          stub_path="stubs/ball_stubs.pkl")
     #remove wrong detections
     ball=ball_tracker.remove_wrong_detections(ball_position=ball)
@@ -37,7 +37,7 @@ def main():
     team_assigner=TeamAssigner()
     player_assignment=team_assigner.get_players_team_across_frame(video_frames=video_frames,
                                                                   player_tracks=player,
-                                                                  read_from_stubs=True,
+                                                                  read_from_stubs=False,
                                                                   stub_path="stubs/player_assignment_stubs.pkl")
     ##########################################################################
     #ball aquisition 
@@ -55,7 +55,7 @@ def main():
     # keypoint detector
     key_point_detector=KeyPointDetector(model_path="models/model_keypoints.pt")
     key_point_detector=key_point_detector.get_court_keypoints(frames=video_frames,
-                                                              read_from_stub=True,
+                                                              read_from_stub=False,
                                                               stub_path="stubs/stub_court_keypoints.pkl")
     ##############################################################################
     # tactical view converter
