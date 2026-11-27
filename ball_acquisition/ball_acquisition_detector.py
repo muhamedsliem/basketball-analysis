@@ -278,7 +278,6 @@ class BallAcquisition:
             
             # Calculate ball center coordinates from bounding box
             ball_center = get_center_of_bbox(ball_bbox)
-            print(ball_center)  # Debug output - can be removed in production
             
             # Find the best player candidate for ball possession in this frame
             best_player_id = self.find_best_candidate_for_possession(

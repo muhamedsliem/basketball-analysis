@@ -50,10 +50,9 @@ class PassAndInterceptionDetector:
             
             # Update previous frame information
             # Check if frame-1 is valid (always true since frame >= 1)
-            if frame - 1 != -1:
+            if ball_acquisition[frame - 1] != -1:
                 prev_holder = ball_acquisition[frame - 1]
-                prev_frame = frame - 1
-            
+                prev_frame = frame - 1            
             # Get the current ball holder (player ID) for this frame
             current_holder = ball_acquisition[frame]
             
@@ -114,10 +113,9 @@ class PassAndInterceptionDetector:
         for frame in range(1, len(ball_acquisition)):
             
             # Update previous frame information
-            if frame - 1 != -1:
+            if ball_acquisition[frame - 1] != -1:
                 prev_holder = ball_acquisition[frame - 1]
-                prev_frame = frame - 1
-            
+                prev_frame = frame - 1            
             # Get the current ball holder for this frame
             current_holder = ball_acquisition[frame]
             
